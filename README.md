@@ -24,16 +24,8 @@ npm install
 
 Copy `.env.example` to `.env` and configure:
 
-```env
-# Required for MCQ generation
-VITE_GEMINI_API_KEY=your_gemini_api_key
 
-# Optional: For production auth & database
-VITE_SUPABASE_URL=https://your-project.supabase.co
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
-```
 
-Get a Gemini API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
 
 ### 3. Run Locally
 
